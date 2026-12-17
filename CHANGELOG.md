@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/governify-next/notifier/compare/v1.0.0...v1.1.0) (2026-12-17)
+
+
+### Features
+
+* new release ([3ead8f3](https://github.com/governify-next/notifier/commit/3ead8f3e3793f888281d50b745adf5e2b783b076))
+
 ## 1.0.0 (2026-11-23)
 
 
